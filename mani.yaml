@@ -1,0 +1,10 @@
+projects:
+  SyntaxChecker:
+    path: ../SyntaxChecker
+  Speedy:
+    path: ../Speedy
+
+tasks:
+  hello:
+    desc: Print Hello World
+    cmd: echo "Hello World"
